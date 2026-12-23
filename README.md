@@ -1,5 +1,7 @@
 # کتابچه آموزش جامع Nginx 
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 راهنمای کامل Nginx برای دواپس‌ها، سیس‌ادمین‌ها، و برنامه‌نویس‌های بکند (Python/Go)، از مفاهیم پایه‌ای HTTP تا معماری‌های میکروسرویس، Docker، و اتوماسیون.
 
 [English index / English project overview](./README.en.md) — The chapter content is currently in Persian.
